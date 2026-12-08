@@ -1,0 +1,210 @@
+# Release Notes - 12.1.2607.9
+
+**Patch:** `acerto-12.1.2607.8-12.1.2607.9`
+**Versão destino:** `12.1.2607.9`
+
+## Alterações no Banco de Dados
+
+### **emsfin**
+
+- **Campo adicionado:** `log_confir_cheq_difdo` (tabela `param_empres_apb`, tipo `logical`)
+- **Campo adicionado:** `cod_layout_extrat` (tabela `param_integr_techfin`, tipo `character`)
+
+### **mgadm**
+
+- **Campo adicionado:** `log-rad-ibs-uf` (tabela `emitente`, tipo `logical`)
+- **Campo adicionado:** `log-rad-ibs-mun` (tabela `emitente`, tipo `logical`)
+- **Campo adicionado:** `log-rad-cbs` (tabela `emitente`, tipo `logical`)
+
+### **mgdis**
+
+- **Campo adicionado:** `ind-nd-fat-antecip` (tabela `param-nf-debito`, tipo `logical`)
+- **Campo adicionado:** `ind-nd-enteg-futur` (tabela `param-nf-debito`, tipo `logical`)
+
+### **mgind**
+
+- **Tabela nova:** `item-estab-simul` _(campos omitidos)_
+- **Tabela nova:** `item-versao-desenho` _(campos omitidos)_
+- **Tabela nova:** `item-versao-desenho-arq` _(campos omitidos)_
+- **Campo adicionado:** `log-simul-fechto` (tabela `param-estoq`, tipo `logical`)
+- **Campo adicionado:** `ind-simul-fechto` (tabela `param-estoq`, tipo `integer`)
+- **Índice adicionado:** `it-estab-per` (tabela `item-estab-simul`)
+- **Índice adicionado:** `estab-it-per` (tabela `item-estab-simul`)
+- **Índice adicionado:** `per-estab-it` (tabela `item-estab-simul`)
+- **Índice adicionado:** `per-it-estab` (tabela `item-estab-simul`)
+- **Índice adicionado:** `item-vers` (tabela `item-versao-desenho`)
+- **Índice adicionado:** `vers-ofic` (tabela `item-versao-desenho`)
+- **Índice adicionado:** `item-vers-arq` (tabela `item-versao-desenho-arq`)
+- **Índice adicionado:** `item-vers-ativo` (tabela `item-versao-desenho-arq`)
+
+### **mov5loc**
+
+- **Tabela nova:** `arg_cheq_difdo_concil` _(campos omitidos)_
+- **Índice adicionado:** `argchqdf_id` (tabela `arg_cheq_difdo_concil`)
+- **Índice adicionado:** `argchqdf_chq` (tabela `arg_cheq_difdo_concil`)
+- **Índice adicionado:** `argchqdf_dt_aprs` (tabela `arg_cheq_difdo_concil`)
+- **Índice adicionado:** `argchqdf_mvtctcr` (tabela `arg_cheq_difdo_concil`)
+
+### **movadm**
+
+- **Campo atualizado:** `cod-identif-event` (tabela `dere-log-envio`)
+- **Campo atualizado:** `cod-identif-event` (tabela `dere-log-envio-xml`)
+- **Campo atualizado:** `cod-id-evento` (tabela `dere-log-envio-xml`)
+
+### **movdis**
+
+- **Campo adicionado:** `cod-crt` (tabela `doc-fiscal-compl`, tipo `integer`)
+- **Campo adicionado:** `tp-regime` (tabela `doc-fiscal-compl`, tipo `integer`)
+- **Campo adicionado:** `valor-total-bc-sn` (tabela `doc-fiscal-tributo`, tipo `decimal`)
+- **Campo adicionado:** `valor-total-sn` (tabela `doc-fiscal-tributo`, tipo `decimal`)
+- **Campo adicionado:** `cod-ativ-sn` (tabela `it-doc-fisc-compl`, tipo `integer`)
+- **Campo adicionado:** `vl-base-sn` (tabela `it-doc-fisc-tributo`, tipo `decimal`)
+- **Campo adicionado:** `aliq-sn` (tabela `it-doc-fisc-tributo`, tipo `decimal`)
+- **Campo adicionado:** `vl-sn` (tabela `it-doc-fisc-tributo`, tipo `decimal`)
+- **Índice adicionado:** `idx-cdn-loja` (tabela `pedido-integr-loja`)
+
+### **movfin**
+
+- **Campo atualizado:** `cod_nota_fisc` (tabela `tfn_giro_contrat`)
+- **Tabela nova:** `movto_tit_acr_rad` _(campos omitidos)_
+- **Tabela nova:** `movto_tit_ap_rad` _(campos omitidos)_
+- **Tabela nova:** `tfn_mais_praz_retorno` _(campos omitidos)_
+- **Campo adicionado:** `blb_json_giro` (tabela `tfn_giro_contrat`, tipo `blob`)
+- **Campo adicionado:** `dsl_contdo_erro` (tabela `tfn_giro_parc_contrat`, tipo `character`)
+- **Índice adicionado:** `mvtttcrr_id` (tabela `movto_tit_acr_rad`)
+- **Índice adicionado:** `mvtttcrr_cliente` (tabela `movto_tit_acr_rad`)
+- **Índice adicionado:** `mvtttcrr_dat_trans` (tabela `movto_tit_acr_rad`)
+- **Índice adicionado:** `mvtttcrr_id_docto` (tabela `movto_tit_acr_rad`)
+- **Índice adicionado:** `mvtttcrr_tip_trib` (tabela `movto_tit_acr_rad`)
+- **Índice adicionado:** `mvtttprd_id` (tabela `movto_tit_ap_rad`)
+- **Índice adicionado:** `mvtttprd_dat_trans` (tabela `movto_tit_ap_rad`)
+- **Índice adicionado:** `mvtttprd_fornec` (tabela `movto_tit_ap_rad`)
+- **Índice adicionado:** `mvtttprd_id_docto` (tabela `movto_tit_ap_rad`)
+- **Índice adicionado:** `mvtttprd_tip_trib` (tabela `movto_tit_ap_rad`)
+- **Índice adicionado:** `tfnmsprg_id` (tabela `tfn_mais_praz_retorno`)
+- **Índice adicionado:** `tfnmsprg_dat` (tabela `tfn_mais_praz_retorno`)
+
+### **movfis**
+
+- **Campo atualizado:** `val-juros-apropr` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-saldo-cont-ini` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-entradas` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-saidas` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-juros` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-saldo-cont-fim` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-var-selic` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-pis-cofins` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-apur` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `dat-ult-atualiz` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `hra-ult-atualiz` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `cod-usuar-ult-atualiz` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `cod-livre-1` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `cod-livre-2` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `log-livre-1` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `log-livre-2` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `num-livre-1` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `num-livre-2` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-livre-1` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `val-livre-2` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `dat-livre-1` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `dat-livre-2` (tabela `dwf-dere-deb-operac-publ`)
+- **Campo atualizado:** `cod-proces` (tabela `dwf-dere-deb-operac-publ`)
+- **Tabela nova:** `dwf-dere-pl-saude` _(campos omitidos)_
+- **Tabela nova:** `dwf-dere-pl-saude-benefic` _(campos omitidos)_
+- **Tabela nova:** `dwf-dere-pl-saude-oper` _(campos omitidos)_
+- **Campo adicionado:** `val-var-mensal` (tabela `dwf-dere-deb-operac-publ`, tipo `decimal`)
+- **Campo adicionado:** `val-result-alien` (tabela `dwf-dere-deb-operac-publ`, tipo `decimal`)
+- **Campo adicionado:** `val-tot-item-rtc` (tabela `dwf-docto-item`, tipo `decimal`)
+- **Índice adicionado:** `dwfdreplsaude_id1` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix10` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix2` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix3` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix4` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix5` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix6` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix7` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix8` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaude_ix9` (tabela `dwf-dere-pl-saude`)
+- **Índice adicionado:** `dwfdreplsaudebenef_id1` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix2` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix3` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix4` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix5` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix6` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix7` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix8` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudebenef_ix9` (tabela `dwf-dere-pl-saude-benefic`)
+- **Índice adicionado:** `dwfdreplsaudeop_id1` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix10` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix11` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix2` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix3` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix4` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix5` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix6` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix7` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix8` (tabela `dwf-dere-pl-saude-oper`)
+- **Índice adicionado:** `dwfdreplsaudeop_ix9` (tabela `dwf-dere-pl-saude-oper`)
+
+### **movind**
+
+- **Tabela nova:** `cotacao-item-trib-me` _(campos omitidos)_
+- **Índice adicionado:** `cotitemtrib` (tabela `cotacao-item-trib-me`)
+
+### **srcadger**
+
+- **Tabela nova:** `control-liveness` _(campos omitidos)_
+- **Tabela nova:** `port-prest-agenda` _(campos omitidos)_
+- **Tabela nova:** `port-prest-agenda-guias` _(campos omitidos)_
+- **Tabela nova:** `port-prest-checkin` _(campos omitidos)_
+- **Tabela nova:** `port-prest-grupo-menu` _(campos omitidos)_
+- **Tabela nova:** `port-prest-guia-checkin` _(campos omitidos)_
+- **Tabela nova:** `port-prest-item-menu` _(campos omitidos)_
+- **Tabela nova:** `port-prest-item-menu-clinic` _(campos omitidos)_
+- **Tabela nova:** `port-prest-item-menu-usuar` _(campos omitidos)_
+- **Campo adicionado:** `cd-protocolo-tiss` (tabela `lote-prestador-tiss`, tipo `character`)
+- **Campo adicionado:** `nom-url-liveness` (tabela `param-ident-face`, tipo `character`)
+- **Campo adicionado:** `qti-seg-timeout` (tabela `param-ident-face`, tipo `integer`)
+- **Índice adicionado:** `control-liveness-1` (tabela `control-liveness`)
+- **Índice adicionado:** `control-liveness-2` (tabela `control-liveness`)
+- **Índice adicionado:** `control-liveness-3` (tabela `control-liveness`)
+- **Índice adicionado:** `idx-agenda` (tabela `port-prest-agenda`)
+- **Índice adicionado:** `idx-prest-situacao-data` (tabela `port-prest-agenda`)
+- **Índice adicionado:** `idx-agenda-guias` (tabela `port-prest-agenda-guias`)
+- **Índice adicionado:** `idx-agenda` (tabela `port-prest-agenda-guias`)
+- **Índice adicionado:** `idx-guia` (tabela `port-prest-agenda-guias`)
+- **Índice adicionado:** `ppc1` (tabela `port-prest-checkin`)
+- **Índice adicionado:** `ppc2` (tabela `port-prest-checkin`)
+- **Índice adicionado:** `ppgm1` (tabela `port-prest-grupo-menu`)
+- **Índice adicionado:** `ppgm2` (tabela `port-prest-grupo-menu`)
+- **Índice adicionado:** `ppgc1` (tabela `port-prest-guia-checkin`)
+- **Índice adicionado:** `ppgc2` (tabela `port-prest-guia-checkin`)
+- **Índice adicionado:** `ppgc3` (tabela `port-prest-guia-checkin`)
+- **Índice adicionado:** `ppim1` (tabela `port-prest-item-menu`)
+- **Índice adicionado:** `ppim4` (tabela `port-prest-item-menu`)
+- **Índice adicionado:** `ppimc1` (tabela `port-prest-item-menu-clinic`)
+- **Índice adicionado:** `ppimc2` (tabela `port-prest-item-menu-clinic`)
+- **Índice adicionado:** `ppimu1` (tabela `port-prest-item-menu-usuar`)
+- **Índice adicionado:** `ppimu2` (tabela `port-prest-item-menu-usuar`)
+- **Índice adicionado:** `ltprstdr_ix5` (tabela `lote-prestador-tiss`)
+
+### **srmovcon**
+
+- **Campo atualizado:** `nr-protocolo-tiss` (tabela `loteimp`)
+- **Campo adicionado:** `cd-protocolo-tiss` (tabela `loteimp`, tipo `character`)
+- **Índice renomeado:** `loteimp3` → `t-b6f0bd065a0847c3ba999d5b015906`
+- **Índice adicionado:** `loteimp3` (tabela `loteimp`)
+- **Índice removido:** `t-b6f0bd065a0847c3ba999d5b015906` (tabela `loteimp`)
+
+### **srmovfin**
+
+- **Campo atualizado:** `cd-especie` (tabela `dev-mensalidade`)
+- **Campo atualizado:** `cd-especie` (tabela `dev-mensalidade-benef`)
+- **Campo adicionado:** `cd-especie-nota` (tabela `dev-mensalidade`, tipo `character`)
+- **Campo adicionado:** `cd-especie-nota` (tabela `dev-mensalidade-benef`, tipo `character`)
+
+### **movfis**
+
+- **Tabela removida:** `dwf-dere-pl-assist-benef`
+- **Tabela removida:** `dwf-dere-pl-assist-oper`
+- **Tabela removida:** `dwf-dere-pl-assist-saude`
